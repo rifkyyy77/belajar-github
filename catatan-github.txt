@@ -1,0 +1,20 @@
+CATATAN BELAJAR GIT & GITHUB
+============================
+
+1. Istilah Dasar
+- Repository (Repo): Folder proyek yang dilacak oleh Git.
+- Commit: Snapshot atau simpanan versi perubahan di lokal.
+- Push: Mengirim commit dari komputer lokal ke GitHub.
+- Pull: Mengambil perubahan terbaru dari GitHub ke komputer lokal.
+- Branch: Cabang kerja terpisah untuk mencoba fitur tanpa merusak main.
+
+2. Alur Kerja Harian (CLI)
+- git status          -> Cek file mana yang berubah atau belum di-stage.
+- git add .           -> Memasukkan semua perubahan ke staging area.
+- git commit -m "..." -> Menyimpan perubahan dengan pesan singkat.
+- git push            -> Mengunggah commit ke remote (GitHub).
+
+3. Latihan Mandiri
+- [ ] Ubah baris ini lalu commit dengan pesan "Update latihan pertama".
+- [ ] Buat branch baru bernama "latihan-branch".
+- [ ] Buka Pull Request atau merge ke branch utama.
