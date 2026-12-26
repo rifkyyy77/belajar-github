@@ -13,8 +13,10 @@ CATATAN BELAJAR GIT & GITHUB
 - git add .           -> Memasukkan semua perubahan ke staging area.
 - git commit -m "..." -> Menyimpan perubahan dengan pesan singkat.
 - git push            -> Mengunggah commit ke remote (GitHub).
+- git remote	      -> Subcommand untuk mengelola daftar koneksi ke repository jarak jauh (remote)
 
 3. Latihan Mandiri
-- [ ] Ubah baris ini lalu commit dengan pesan "Update latihan pertama".
+- [x] Ubah baris ini lalu commit dengan pesan "Update latihan pertama".
+      = Ini merupakan perubahan pertama yang aku lakukan.
 - [ ] Buat branch baru bernama "latihan-branch".
 - [ ] Buka Pull Request atau merge ke branch utama.
