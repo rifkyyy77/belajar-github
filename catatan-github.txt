@@ -18,5 +18,5 @@ CATATAN BELAJAR GIT & GITHUB
 3. Latihan Mandiri
 - [x] Ubah baris ini lalu commit dengan pesan "Update latihan pertama".
       = Ini merupakan perubahan pertama yang aku lakukan.
-- [ ] Buat branch baru bernama "latihan-branch".
+- [x] Buat branch baru bernama "latihan-branch".
 - [ ] Buka Pull Request atau merge ke branch utama.
