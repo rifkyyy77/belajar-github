@@ -46,8 +46,8 @@ Keterangan:
 
 5. Latihan Mandiri
 
-- [ ] Buat branch baru bernama "latihan-branch".
-- [ ] Buat file bernama "branch-notes.txt".
+- [x] Buat branch baru bernama "latihan-branch".
+- [x] Buat file bernama "branch-notes.txt".
 - [ ] Isi file dengan catatan materi branching.
 - [ ] Lakukan git add dan git commit.
 - [ ] Push branch ke GitHub.
