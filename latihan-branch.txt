@@ -1,0 +1,61 @@
+CATATAN BELAJAR GIT & GITHUB
+MATERI: BRANCHING DAN MERGING
+
+================================
+
+1. Memahami Branch
+
+Branch adalah cabang dari repository yang memungkinkan kita mengembangkan fitur atau melakukan eksperimen tanpa mengganggu kode utama (main).
+
+Beberapa perintah dasar:
+
+- git branch                  -> Melihat daftar branch.
+- git branch nama-branch      -> Membuat branch baru.
+- git switch nama-branch      -> Berpindah ke branch lain.
+- git switch -c nama-branch   -> Membuat sekaligus berpindah ke branch baru.
+- git branch -d nama-branch   -> Menghapus branch lokal.
+
+2. Memahami Perbedaan Main dan Branch
+
+- Main: Branch utama yang biasanya berisi versi proyek yang stabil.
+- Feature Branch: Branch untuk mengembangkan fitur atau melakukan perubahan tertentu.
+- Setiap branch dapat memiliki commit yang berbeda.
+- Perubahan dalam satu branch tidak otomatis masuk ke branch lainnya.
+
+3. Menggabungkan Branch (Merge)
+
+Merge adalah proses menggabungkan perubahan dari satu branch ke branch lainnya.
+
+Contoh alur:
+
+- git switch main
+- git merge latihan-branch
+
+Perintah tersebut akan menggabungkan perubahan dari latihan-branch ke main.
+
+4. Mengunggah Branch ke GitHub
+
+Untuk mengunggah branch baru ke repository GitHub:
+
+- git push -u origin latihan-branch
+
+Keterangan:
+- origin: Nama remote repository.
+- latihan-branch: Nama branch yang akan diunggah.
+- -u: Menghubungkan branch lokal dengan branch remote agar push berikutnya lebih mudah.
+
+5. Latihan Mandiri
+
+- [ ] Buat branch baru bernama "latihan-branch".
+- [ ] Buat file bernama "branch-notes.txt".
+- [ ] Isi file dengan catatan materi branching.
+- [ ] Lakukan git add dan git commit.
+- [ ] Push branch ke GitHub.
+- [ ] Periksa apakah branch sudah muncul di GitHub.
+- [ ] Coba gabungkan branch ke main menggunakan Pull Request.
+
+================================
+
+KESIMPULAN
+
+Branch membantu developer bekerja secara terpisah dan terorganisasi. Dengan memahami branching dan merging, kita dapat mengembangkan proyek secara lebih aman tanpa harus langsung mengubah branch utama.
